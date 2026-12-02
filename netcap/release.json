@@ -1,3 +1,13 @@
 {
-  "version": "1.1.0"
+  "version": "1.1.0",
+  "assets": {
+    "arm64": {
+      "sha256": "efe6b606ee9bab6a4090b3a1e15b164844b04f5f475846cab883ab712a3a86cd",
+      "size": 7646956
+    },
+    "amd64": {
+      "sha256": "ac569de4dfa7b76e48fe3353b2469201ae569c632d75125a973c9f21d21a3e03",
+      "size": 8700560
+    }
+  }
 }
