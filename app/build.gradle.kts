@@ -160,7 +160,7 @@ android {
     compileSdk = 37
     compileSdkMinor = 1
     defaultConfig {
-        applicationId = "ai.antigem"
+        applicationId = "app.x6z33x"
         minSdk = 24
         targetSdk = 28
         versionCode = appVersionCode
